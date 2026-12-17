@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MD1팀 부서 포털</title>
+<style>
+:root { --fg:#1f2328; --muted:#5f6b7a; --bg:#f4f5f7; --panel:#fff; --line:#e3e6ea; --accent:#2563eb; }
+@media (prefers-color-scheme: dark) { :root { --fg:#e6e8eb; --muted:#9aa4b1; --bg:#111418; --panel:#1a1e24; --line:#2c323a; --accent:#5b8def; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--fg); font-family:-apple-system,"Segoe UI","Malgun Gothic","Apple SD Gothic Neo",sans-serif; }
+main { max-width:960px; margin:0 auto; padding:40px 16px 60px; }
+h1 { font-size:28px; margin:0; }
+.sub { color:var(--muted); font-size:14px; margin:6px 0 28px; }
+h2 { font-size:16px; margin:28px 0 12px; color:var(--muted); font-weight:600; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; }
+a.card { display:block; text-decoration:none; color:inherit; background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:20px; transition:border-color .15s, transform .15s; }
+a.card:hover { border-color:var(--accent); transform:translateY(-2px); }
+.card .tag { display:inline-block; font-size:12px; color:var(--accent); border:1px solid var(--accent); border-radius:999px; padding:2px 8px; margin-bottom:10px; }
+.card h3 { margin:0 0 6px; font-size:18px; }
+.card p { margin:0; color:var(--muted); font-size:14px; line-height:1.5; }
+.card.soon { opacity:.55; pointer-events:none; }
+footer { margin-top:40px; color:var(--muted); font-size:12px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>MD1팀 부서 포털</h1>
+  <p class="sub">하우징플랫폼 부문 MD1팀 · 건자재 영업 업무 도구 모음</p>
+
+  <h2>매출 관리</h2>
+  <div class="grid">
+    <a class="card" href="숙제.html">
+      <span class="tag">대시보드</span>
+      <h3>2026 매출 목표 진도율</h3>
+      <p>팀·개인별 11월 확정 진도율, 현장별 추정 기준 예상 진도율, 연간 누계·예상 달성률 (기준일 2026-11-11)</p>
+    </a>
+    <a class="card soon" href="#">
+      <span class="tag">준비 중</span>
+      <h3>월말 채권현황</h3>
+      <p>매출채권 현황 정리 (추가 예정)</p>
+    </a>
+  </div>
+
+  <footer>업데이트: 2026-12-17 · 내부 업무용</footer>
+</main>
+</body>
+</html>
